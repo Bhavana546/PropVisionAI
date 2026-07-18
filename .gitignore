@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual Environment
+backend/venv/
+
+# Environment Variables
+backend/.env
+
+# VS Code
+.vscode/
+
+# Python Cache
+.pytest_cache/
+.mypy_cache/
+
+# Node
+frontend/node_modules/
+
+# Build
+dist/
+build/
+
+# OS Files
+.DS_Store
+Thumbs.db
